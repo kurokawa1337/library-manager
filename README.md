@@ -45,40 +45,6 @@
 
 ---
 
-## Структура проєкту
-
-```text
-├── db.json                        # База даних для json-server (books, visitors, cards)
-├── .env.example                   # Приклад змінних оточення (VITE_API_URL)
-└── src/
-    ├── api/
-    │   ├── libraryApi.ts          # Axios-клієнт, CRUD-запити до json-server та fallback у localStorage
-    │   ├── seedData.ts            # Стартові тестові дані
-    │   └── useLibraryQueries.ts   # Хуки TanStack Query (useQuery та useMutation)
-    ├── components/
-    │   ├── BookFormDialog.tsx     # Модальна форма створення/редагування книги
-    │   ├── Modal.tsx              # Базовий компонент модального вікна
-    │   ├── NewCardDialog.tsx      # Модальна форма видачі книги
-    │   ├── TableToolbar.tsx       # Панель пошуку та сортування для таблиць
-    │   └── VisitorFormDialog.tsx  # Модальна форма створення/редагування відвідувача
-    ├── layouts/
-    │   └── RootLayout.tsx         # Верхня навігація (<NavLink>) та контейнер сторінок (<Outlet/>)
-    ├── pages/
-    │   ├── BooksPage.tsx          # Сторінка /books
-    │   ├── VisitorsPage.tsx       # Сторінка /visitors
-    │   ├── CardsPage.tsx          # Сторінка /cards
-    │   ├── StatisticsPage.tsx     # Сторінка /statistics
-    │   └── NotFoundPage.tsx       # Сторінка 404
-    ├── schemas/
-    │   └── librarySchemas.ts      # Схеми валідації Zod та типи форм
-    ├── types/
-    │   └── library.types.ts       # TypeScript-інтерфейси сутностей
-    ├── router.tsx                 # Конфігурація маршрутів React Router v8
-    └── main.tsx                   # Точка входу з QueryClientProvider та RouterProvider
-```
-
----
-
 ## Інструкція із запуску
 
 Для повноцінної роботи проєкту з локальним REST API необхідно запустити **два процеси паралельно у двох окремих вікнах терміналу** (один для бекенду `json-server`, другий для фронтенду `Vite`).
